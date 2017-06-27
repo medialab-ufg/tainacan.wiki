@@ -1,5 +1,6 @@
 # Bem vindo à Wiki do Tainacan.
 ==============================================
+
 Aqui estão organizados todos os Templates e Planos para o projeto elaborados por membros da ***MediaLab-UFG***.
 
 Acesse a barra lateral para navegar pelas páginas da Wiki do **Tainacan**.
